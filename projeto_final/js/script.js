@@ -1,34 +1,61 @@
-// =========================================================
-// JavaScript da landing page (tópicos 22 a 25)
-// Veja o resultado em: F12 > aba Console
-// =========================================================
 
-// ETAPA 8 · Tópico 22
-// Escreva um console.log dizendo que o JS está funcionando.
+let nome = "Tedokan Dojo";
+let mensalidade = 130;
+let aulaGratis = true;
+let alunoVip = false;
 
+console.log(nome);
+console.log(mensalidade);
+console.log(aulaGratis);
 
-// ETAPA 8 · Tópico 23: variáveis e tipos
-// Crie: const nomeEmpresa (string), let anoFundacao e let anoAtual (number),
-// let orcamentoGratis (boolean). Mostre no Console o typeof de uma delas.
+let desconto = mensalidade - 10;
+let brinde = mensalidade >= 100 || alunoVip;
 
+console.log("Preço com desconto: R$", desconto);
+console.log("Ganha brinde?", brinde);
 
-// ETAPA 8 · Tópico 24: operadores
-// 1) Calcule os anos de mercado (anoAtual - anoFundacao) e mostre.
-// 2) Calcule o preço de um serviço com 10% de desconto no Pix.
-// 3) Crie ganhaBrinde = valorServico >= 100 || clienteVip  e mostre.
+// Saudação
+let hora = new Date().getHours();
+let saudacao;
 
+if (hora < 12) {
+    saudacao = "Bom dia";
+} else if (hora <= 18) {
+    saudacao = "Boa tarde";
+} else {
+    saudacao = "Boa noite";
+}
 
-// ETAPA 8 · Tópico 25: if / else if / else
-// let hora = new Date().getHours();   // hora do relógio (0 a 23)
-// Monte a saudação: antes de 12 "Bom dia", antes de 18 "Boa tarde",
-// senão "Boa noite". Depois, use && para dizer se a loja está
-// ABERTA (das 9h às 18h) ou fechada.
+// Horário de atendimento de exemplo
+let aberto = hora >= 9 && hora < 21;
 
+if (aberto) {
+    document.getElementById("mensagem-horario").textContent = saudacao + "! Estamos dentro do horário de atendimento do exemplo.";
+} else {
+    document.getElementById("mensagem-horario").textContent = saudacao + "! Estamos fora do horário de atendimento do exemplo.";
+}
 
-// ETAPA 8 · Tópico 25: switch
-// let diaSemana = new Date().getDay();  // 0 = domingo ... 6 = sábado
-// Crie uma promoção diferente para pelo menos 3 dias (case + break)
-// e um default. Mostre no Console.
+// Mensagem do dia
+let dia = new Date().getDay();
+let mensagem;
 
+switch (dia) {
+    case 0: mensagem = "Domingo: descanse!"; break;
+    case 1: mensagem = "Segunda-feira: comece com energia!"; break;
+    case 2: mensagem = "Terça-feira: conheça o Yusul!"; break;
+    case 3: mensagem = "Quarta-feira: siga firme!"; break;
+    case 4: mensagem = "Quinta-feira: aprenda algo novo!"; break;
+    case 5: mensagem = "Sexta-feira: termine bem a semana!"; break;
+    default: mensagem = "Sábado: confira os horários!";
+}
 
-// Por último: UM alert com a saudação, o nome da empresa e a promoção.
+document.getElementById("promocao-dia").textContent = mensagem;
+
+// Formulário
+document.getElementById("form-contato").addEventListener("submit", function(evento) {
+    evento.preventDefault();
+    let nomeAluno = document.getElementById("nome").value;
+    document.getElementById("resposta-form").textContent = "Obrigado, " + nomeAluno + "! Mensagem simulada.";
+});
+
+alert("Bem-vindo ao " + nome + "!");
