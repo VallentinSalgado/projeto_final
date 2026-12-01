@@ -1,58 +1,326 @@
-/* =========================================================
-   CSS EXTERNO da landing page (tópico 15)
-   Preencha cada bloco na ordem do roteiro.
-   Paleta sugerida:
-     azul-marinho  #1B2A4A
-     verde-azulado #0F8B8D
-     âmbar         #F2A541
-     cinza claro   #F4F7FA
-   ========================================================= */
+/* O seletor * seleciona todos os elementos da página */
+* {
+    margin: 0; /* Remove as margens padrões */
+    padding: 0; /* Remove os espaços internos padrões */
+    box-sizing: border-box; /* Faz o tamanho incluir borda e preenchimento */
+}
 
-/* ETAPA 5 · Tópico 16: reset inicial
-   seletor universal * → margin 0, padding 0, box-sizing border-box */
+/* Configurações gerais do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte do texto */
+    line-height: 1.6; /* Define o espaço entre as linhas */
+    color: #222; /* Define a cor dos textos */
+    background: #f4f4f4; /* Define a cor de fundo da página */
+}
 
+/* Estilização do cabeçalho e rodapé */
+header, footer {
+    background: #222; /* Coloca o fundo escuro */
+    color: white; /* Deixa o texto branco */
+    padding: 20px; /* Adiciona espaço interno */
+}
 
-/* ETAPA 5 · Tópicos 17 e 20: body
-   font-family, font-size 18px, line-height, color, background-color */
+/* Organiza os elementos usando Flexbox */
+.cabecalho-conteudo, nav, .cards, .sobre-conteudo, .contato, footer {
+    display: flex; /* Ativa o Flexbox */
+    justify-content: space-between; /* Distribui os elementos com espaço entre eles */
+    align-items: center; /* Alinha os elementos no centro vertical */
+    gap: 20px; /* Define o espaço entre os elementos */
+}
 
+/* Estilização do logo */
+.logo {
+    color: white; /* Define a cor do texto */
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
 
-/* ETAPA 5 · Tópico 19: seletores de tag (h2, h3, p, a) */
+/* Define o tamanho da imagem do logo */
+.logo img {
+    width: 45px; /* Define a largura da imagem */
+    vertical-align: middle; /* Alinha a imagem com o texto */
+}
 
+/* Estiliza os links do menu, rodapé e dados de contato */
+nav a, footer a, .dados a {
+    color: inherit; /* Usa a cor do elemento pai */
+    text-decoration: none; /* Remove o sublinhado */
+    margin: 5px; /* Adiciona espaço externo */
+}
 
-/* ETAPA 5 · .container
-   max-width 1100px, margin 0 auto, padding 0 24px */
+/* Efeito quando o mouse passa por cima dos links */
+nav a:hover, footer a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
 
+/* Seção principal de destaque do site */
+.hero {
+    background: #333; /* Define o fundo escuro */
+    color: white; /* Define o texto branco */
+    padding: 55px 8%; /* Adiciona espaço interno */
+    display: flex; /* Organiza os elementos lado a lado */
+    align-items: center; /* Alinha os elementos verticalmente */
+    justify-content: space-between; /* Separa os conteúdos */
+    gap: 30px; /* Espaço entre os elementos */
+}
 
-/* ETAPA 6 · Tópico 18: cabeçalho com Flexbox
-   .cabecalho, .cabecalho-conteudo (display flex, space-between),
-   .marca, .menu ul (flex, gap, list-style none), .menu a, .menu a:hover */
+/* Limita a largura do conteúdo principal */
+.hero-conteudo {
+    max-width: 650px; /* Define a largura máxima */
+}
 
+/* Estiliza o título principal */
+.hero h1 {
+    font-size: 38px; /* Define o tamanho da fonte */
+    margin: 10px 0; /* Adiciona margem em cima e embaixo */
+}
 
-/* ETAPA 6 · Tópico 17: hero
-   .hero (background linear-gradient), .hero-conteudo (flex),
-   .hero-texto (flex: 1), .hero h1, .destaque, .hero-imagem */
+/* Destaca uma parte do título */
+.hero h1 span {
+    color: #e2b84b; /* Coloca a cor dourada no texto */
+}
 
+/* Adiciona espaço nos parágrafos da seção principal */
+.hero p {
+    margin: 12px 0; /* Define margem vertical */
+}
 
-/* ETAPA 6 · .botao e .botao:hover */
+/* Configura a imagem de destaque */
+.foto-destaque img {
+    width: 180px; /* Define a largura da imagem */
+    border-radius: 8px; /* Arredonda os cantos */
+}
 
+/* Estilização dos botões */
+.botao {
+    display: inline-block; /* Permite definir tamanho e espaçamento */
+    background: #d5a72e; /* Define o fundo dourado */
+    color: #222; /* Define a cor do texto */
+    border: 0; /* Remove a borda */
+    padding: 10px 18px; /* Adiciona espaço interno */
+    margin-top: 10px; /* Adiciona espaço acima */
+    text-decoration: none; /* Remove o sublinhado */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    border-radius: 4px; /* Arredonda os cantos */
+}
 
-/* ETAPA 7 · seções: .secao (padding), .secao-clara (background) */
+/* Estilização das seções do site */
+.secao {
+    padding: 45px 8%; /* Adiciona espaço interno */
+    background: white; /* Define o fundo branco */
+}
 
+/* Espaçamento dos títulos das seções */
+.secao h2 {
+    margin-bottom: 15px; /* Adiciona espaço abaixo do título */
+}
 
-/* ETAPA 7 · Tópico 18: .cards (flex + gap) e .card (flex: 1, borda, sombra) */
+/* Texto usado para chamar atenção */
+.chamada {
+    color: #9a741b; /* Define a cor dourada escura */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
 
+/* Espaçamento do texto de introdução */
+.introducao {
+    margin-bottom: 20px; /* Adiciona espaço abaixo */
+}
 
-/* ETAPA 7 · Tópico 12: .tabela (border-collapse), th, td, thead, tfoot */
+/* Organiza a parte sobre o projeto */
+.sobre-conteudo {
+    align-items: flex-start; /* Alinha os elementos pelo topo */
+}
 
+/* Divide o espaço entre o texto e os passos */
+.sobre-conteudo > p, .passos {
+    flex: 1; /* Faz os elementos ocuparem espaços iguais */
+}
 
-/* ETAPA 7 · Tópico 14: fieldset, legend, label, input, select, textarea */
+/* Adiciona recuo na lista de passos */
+.passos ol {
+    padding-left: 22px; /* Afasta os números da borda */
+}
 
+/* Organiza os cards de informações */
+.cards {
+    align-items: stretch; /* Faz os cards terem a mesma altura */
+}
 
-/* ETAPA 7 · .rodape */
+/* Estilização individual dos cards */
+.card {
+    background: #f1f1f1; /* Define o fundo cinza claro */
+    padding: 20px; /* Adiciona espaço interno */
+    border: 1px solid #ddd; /* Cria uma borda fina */
+    border-radius: 5px; /* Arredonda os cantos */
+    flex: 1; /* Faz os cards dividirem o espaço igualmente */
+}
 
+/* Espaçamento dos títulos e textos dos cards */
+.card h3, .card p {
+    margin: 10px 0; /* Adiciona margem vertical */
+}
 
-/* ETAPA 7 · Tópico 21: responsividade
-   @media (max-width: 768px) {
-       colocar flex-direction: column em
-       .cabecalho-conteudo, .hero-conteudo e .cards
-   } */
+/* Adiciona recuo nas listas dos cards */
+.card ul {
+    padding-left: 20px; /* Afasta os itens da borda */
+}
+
+/* Define o tamanho dos ícones */
+.icone {
+    font-size: 28px; /* Aumenta o tamanho do ícone */
+}
+
+/* Define o fundo da seção de preços */
+.precos {
+    background: #eee; /* Coloca o fundo cinza */
+}
+
+/* Permite rolar a tabela na horizontal se necessário */
+.tabela {
+    overflow-x: auto; /* Evita que a tabela ultrapasse a tela */
+}
+
+/* Configura a tabela de preços */
+table {
+    width: 100%; /* Ocupa toda a largura disponível */
+    border-collapse: collapse; /* Junta as bordas das células */
+    background: white; /* Define o fundo branco */
+}
+
+/* Estiliza as células e os títulos da tabela */
+th, td {
+    border: 1px solid #ccc; /* Adiciona bordas */
+    padding: 12px; /* Adiciona espaço interno */
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+/* Estiliza o cabeçalho da tabela */
+th {
+    background: #333; /* Fundo escuro */
+    color: white; /* Texto branco */
+}
+
+/* Deixa o rodapé da tabela em negrito */
+tfoot {
+    font-weight: bold; /* Destaca as informações finais */
+}
+
+/* Organiza a parte sobre a ABYS */
+.abys {
+    display: flex; /* Organiza os elementos lado a lado */
+    align-items: center; /* Alinha os elementos verticalmente */
+    gap: 25px; /* Espaço entre imagem e texto */
+}
+
+/* Define o tamanho da imagem da ABYS */
+.abys img {
+    width: 120px; /* Define a largura */
+}
+
+/* Estiliza links específicos */
+.link {
+    color: #8a6412; /* Define a cor dourada escura */
+}
+
+/* Organiza a seção de contato */
+.contato {
+    align-items: flex-start; /* Alinha os elementos pelo topo */
+}
+
+/* Divide o espaço entre os dados e o formulário */
+.contato > div, .contato form {
+    flex: 1; /* Cada parte ocupa o mesmo espaço */
+}
+
+/* Adiciona espaço entre os dados de contato */
+.dados p {
+    margin: 15px 0; /* Define margem vertical */
+}
+
+/* Estilização do formulário */
+form {
+    background: #f1f1f1; /* Define o fundo cinza claro */
+    padding: 20px; /* Adiciona espaço interno */
+    border-radius: 5px; /* Arredonda os cantos */
+}
+
+/* Organiza os grupos de campos do formulário */
+fieldset {
+    border: 1px solid #bbb; /* Define a borda */
+    padding: 15px; /* Adiciona espaço interno */
+    margin-bottom: 15px; /* Adiciona espaço abaixo */
+}
+
+/* Estiliza o título dos grupos do formulário */
+legend {
+    font-weight: bold; /* Deixa o texto em negrito */
+    padding: 5px; /* Adiciona espaço interno */
+}
+
+/* Estiliza os textos dos campos */
+label {
+    display: block; /* Faz cada label ocupar uma linha */
+    margin-top: 10px; /* Adiciona espaço acima */
+}
+
+/* Configura os campos de texto, seleção e mensagem */
+input:not([type="radio"]), select, textarea {
+    width: 100%; /* Ocupa toda a largura disponível */
+    padding: 9px; /* Adiciona espaço interno */
+    margin: 5px 0; /* Adiciona espaço externo */
+    border: 1px solid #aaa; /* Define a borda */
+}
+
+/* Organiza as opções do formulário */
+.opcao {
+    display: inline-block; /* Permite deixar opções lado a lado */
+    margin-right: 15px; /* Adiciona espaço à direita */
+}
+
+/* Estiliza o botão de limpar */
+.limpar {
+    padding: 10px 15px; /* Define o espaço interno */
+    cursor: pointer; /* Mostra que é clicável */
+}
+
+/* Configura os textos pequenos */
+small {
+    display: block; /* Faz ocupar uma linha */
+    margin-top: 10px; /* Adiciona espaço acima */
+}
+
+/* Permite que o rodapé quebre em várias linhas */
+footer {
+    flex-wrap: wrap; /* Move elementos para outra linha se faltar espaço */
+}
+
+/* Configura a observação do rodapé */
+.nota {
+    width: 100%; /* Ocupa toda a largura */
+    font-size: 13px; /* Define um tamanho menor para o texto */
+}
+
+/* Responsividade: configurações para telas menores */
+@media (max-width: 768px) {
+
+    /* Coloca os elementos um abaixo do outro em celulares */
+    .cabecalho-conteudo, nav, .hero, .sobre-conteudo, .cards, .abys, .contato, footer {
+        flex-direction: column; /* Muda a direção para vertical */
+        align-items: flex-start; /* Alinha os elementos à esquerda */
+    }
+
+    /* Diminui o título principal em telas menores */
+    .hero h1 {
+        font-size: 30px; /* Reduz o tamanho da fonte */
+    }
+
+    /* Ajusta o espaço entre os links do menu */
+    nav {
+        gap: 8px; /* Diminui a distância entre os links */
+    }
+
+    /* Diminui a imagem de destaque em celulares */
+    .foto-destaque img {
+        width: 120px; /* Reduz a largura da imagem */
+    }
+}
