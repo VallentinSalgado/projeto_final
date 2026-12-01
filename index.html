@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tedokan Dojo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="topo">
+    <div class="cabecalho">
+        <a class="logo" href="#topo">
+            <img src="img/luta.jpg" alt="Logo"> TEDOKAN DOJO
+        </a>
+        <nav>
+            <a href="#sobre">A escola</a>
+            <a href="#modalidades">Modalidades</a>
+            <a href="#precos">Preços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div>
+        <p>DISCIPLINA • RESPEITO • CORAGEM</p>
+        <h1>Treine com vontade.<br><span>Evolua a cada dia.</span></h1>
+        <p>O Tedokan Dojo é uma escola de artes marciais localizada em Esteio, no Rio Grande do Sul. Conheça nossas modalidades!</p>
+        <a class="botao" href="#contato">Quero conhecer</a>
+        <p id="mensagem-horario"></p>
+        <p id="promocao-dia"></p>
+    </div>
+
+    <div>
+        <img class="imagem" src="img/luta.jpg" alt="Logo ABYS">
+        <p>Associação Brasileira de Yusul</p>
+    </div>
+</section>
+
+<section class="secao" id="sobre">
+    <h2>Sobre a escola</h2>
+    <p>O Tedokan Dojo fica na Avenida Padre Claret, em Esteio, e está ligado à Associação Brasileira de Yusul (ABYS). A escola oferece aulas de Yusul, Jiu-Jitsu, Muay Thai, Kickboxing e Caratê. As artes marciais ajudam a desenvolver respeito, concentração e disciplina.</p>
+
+    <h3>Como começar?</h3>
+    <ol>
+        <li>Escolha uma modalidade.</li>
+        <li>Entre em contato para saber os horários.</li>
+        <li>Conheça o espaço.</li>
+        <li>Comece suas aulas.</li>
+    </ol>
+</section>
+
+<section class="secao" id="modalidades">
+    <h2>Modalidades</h2>
+
+    <div class="cards">
+        <article class="card">
+            <h3>Yusul e Jiu-Jitsu</h3>
+            <p>Modalidades que trabalham técnica e estratégia.</p>
+            <ul>
+                <li>Aprender técnicas</li>
+                <li>Melhorar o equilíbrio</li>
+                <li>Praticar respeito</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Muay Thai e Kickboxing</h3>
+            <p>Treinos com golpes e exercícios físicos.</p>
+            <ul>
+                <li>Aprender movimentos</li>
+                <li>Trabalhar agilidade</li>
+                <li>Melhorar o condicionamento</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Karatê</h3>
+            <p>Arte marcial que valoriza a técnica.</p>
+            <ul>
+                <li>Conhecer fundamentos</li>
+                <li>Treinar concentração</li>
+                <li>Respeitar os colegas</li>
+            </ul>
+        </article>
+    </div>
+</section>
+
+<section class="secao" id="precos">
+    <h2>Tabela de valores</h2>
+    <p>Valores fictícios para o trabalho escolar.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Modalidade</th>
+                <th>Plano</th>
+                <th>Mensalidade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Yusul</td><td>Mensal</td><td>R$ 120,00</td></tr>
+            <tr><td>Jiu-Jitsu</td><td>Mensal</td><td>R$ 130,00</td></tr>
+            <tr><td>Muay Thai / Kickboxing</td><td>Mensal</td><td>R$ 125,00</td></tr>
+            <tr><td>Caratê</td><td>Mensal</td><td>R$ 115,00</td></tr>
+        </tbody>
+        <tfoot>
+            <tr><td colspan="3">Aula experimental gratuita.</td></tr>
+        </tfoot>
+    </table>
+</section>
+
+<section class="secao abys">
+    <img src="img/luta.jpg" alt="Logo ABYS">
+    <div>
+        <h2>Associação ABYS</h2>
+        <p>O Tedokan Dojo tem ligação com a Associação Brasileira de Yusul.</p>
+        <a href="https://www.instagram.com/yusul_brasil/">Instagram da ABYS</a>
+    </div>
+</section>
+
+<section class="secao contato" id="contato">
+    <div>
+        <h2>Entre em contato</h2>
+        <p>Endereço: Av. Padre Claret, 1655 – Parque Amador, Esteio – RS</p>
+        <p>Telefones: (51) 99658-3847 / (51) 99627-8491</p>
+        <p>Instagram: <a href="https://www.instagram.com/dojo_tedokan/">@dojo_tedokan</a></p>
+    </div>
+
+    <form id="form-contato">
+        <fieldset>
+            <legend>Seus dados</legend>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" required>
+
+            <label for="senha">Senha de demonstração:</label>
+            <input type="password" id="senha" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Sobre o treino</legend>
+
+            <label for="modalidade">Modalidade:</label>
+            <select id="modalidade">
+                <option>Yusul</option>
+                <option>Jiu-Jitsu</option>
+                <option>Muay Thai</option>
+            </select>
+
+            <p>Como prefere receber uma resposta?</p>
+            <label><input type="radio" name="resposta" value="WhatsApp" checked> WhatsApp</label>
+            <label><input type="radio" name="resposta" value="E-mail"> E-mail</label>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="4"></textarea>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+
+            <p id="resposta-form"></p>
+            <small>Formulário demonstrativo. Não use uma senha verdadeira.</small>
+        </fieldset>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>Trabalho escolar de Vallentin Salgado.</p>
+    <a href="mailto:seuemail@exemplo.com">Meu e-mail</a>
+    <a href="https://github.com/seu-usuario">Meu GitHub</a>
+    <a href="#topo">Voltar ao topo</a>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
